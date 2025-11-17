@@ -1,16 +1,17 @@
-## Hi there 👋
+# Pemberitahuan Perubahan Username
 
-<!--
-**ArbathAbdurrahman/ArbathAbdurrahman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Terima kasih telah mengunjungi profil ini.
 
-Here are some ideas to get you started:
+> [!IMPORTANT]
+> **Akun Ini Telah Dimigrasikan**
+> 
+> Akun ini (**[ArbathAbdurrahman]**) sudah berpindah dan hanya berfungsi sebagai penanda.
+> 
+> Profil utama saya sekarang dapat ditemukan di:
+> ## [https://github.com/Arbath](https://github.com/Arbath)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Semua repositori, kontribusi, dan aktivitas selanjutnya akan dilanjutkan di akun baru tersebut.
+
+Mohon perbarui semua tautan atau bookmark yang merujuk ke profil lama ini.
+
+Terima kasih!
